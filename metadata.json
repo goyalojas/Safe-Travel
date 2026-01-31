@@ -1,0 +1,7 @@
+{
+  "name": "SAFE-TRAVEL INDIA - Tourist Safety Platform",
+  "description": "A comprehensive National Tourist Safety & Smart Travel Platform featuring AI trip planning, live movement simulation, and SOS emergency modules.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
